@@ -1,0 +1,236 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A reusable component library built with SCSS partials, variables and mixins.">
+    <title>PixelKit - SCSS Component Library</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header class="navbar">
+        <a href="#" class="navbar__brand">PixelKit.</a>
+
+        <nav class="navbar__links" aria-label="Main navigation">
+            <a href="#home" class="active">Home</a>
+            <a href="#buttons">Buttons</a>
+            <a href="#cards">Cards</a>
+            <a href="#components">Components</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="container">
+                <span class="badge badge-primary">Reusable UI Components</span>
+
+                <h1 class="hero__title">
+                    Build Beautiful Interfaces with PixelKit
+                </h1>
+
+                <p class="hero__description">
+                    A clean and reusable component library built with
+                    SCSS partials, variables, mixins and modern CSS.
+                </p>
+
+                <a href="#components" class="btn btn-primary btn-large">
+                    Explore Components
+                </a>
+            </div>
+        </section>
+
+        <!-- Buttons -->
+        <section class="section" id="buttons">
+            <div class="container">
+                <div class="section-heading">
+                    <h2>Button Components</h2>
+                    <p>Reusable buttons with different styles and sizes.</p>
+                </div>
+
+                <div class="demo-row">
+                    <button class="btn btn-primary">Primary Button</button>
+                    <button class="btn btn-secondary">Secondary Button</button>
+                    <button class="btn btn-outline">Outline Button</button>
+                    <button class="btn btn-danger">Delete</button>
+                </div>
+
+                <div class="demo-row">
+                    <button class="btn btn-primary btn-small">Small</button>
+                    <button class="btn btn-primary">Normal</button>
+                    <button class="btn btn-primary btn-large">Large</button>
+                    <button class="btn btn-primary" disabled>Disabled</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Cards -->
+        <section class="section" id="cards">
+            <div class="container">
+                <div class="section-heading">
+                    <h2>Card Components</h2>
+                    <p>Flexible cards for presenting information.</p>
+                </div>
+
+                <div class="card-grid">
+
+                    <article class="card">
+                        <div class="card__icon" aria-hidden="true">🎨</div>
+                        <h3 class="card__title">Creative Design</h3>
+                        <p class="card__description">
+                            Build attractive user interfaces with
+                            reusable design components.
+                        </p>
+                        <div class="card__footer">
+                            <span class="badge badge-primary">Design</span>
+                            <a href="#components" class="text-primary">Explore →</a>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <div class="card__icon" aria-hidden="true">⚡</div>
+                        <h3 class="card__title">Fast Development</h3>
+                        <p class="card__description">
+                            Save development time by reusing
+                            ready-made component styles.
+                        </p>
+                        <div class="card__footer">
+                            <span class="badge badge-success">Productivity</span>
+                            <a href="#components" class="text-primary">Explore →</a>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <div class="card__icon" aria-hidden="true">📱</div>
+                        <h3 class="card__title">Responsive Layout</h3>
+                        <p class="card__description">
+                            Create layouts that adapt to mobile,
+                            tablet and desktop screens.
+                        </p>
+                        <div class="card__footer">
+                            <span class="badge badge-warning">Responsive</span>
+                            <a href="#components" class="text-primary">Explore →</a>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Other Components -->
+        <section class="section" id="components">
+            <div class="container">
+                <div class="section-heading">
+                    <h2>More UI Components</h2>
+                    <p>Reusable badges, alerts and form elements.</p>
+                </div>
+
+                <!-- Badges -->
+                <div class="component-section">
+                    <h3 class="component-section__title">Badges</h3>
+
+                    <div class="demo-row">
+                        <span class="badge badge-primary">Primary</span>
+                        <span class="badge badge-success">Success</span>
+                        <span class="badge badge-warning">Warning</span>
+                        <span class="badge badge-danger">Danger</span>
+                    </div>
+                </div>
+
+                <!-- Alerts -->
+                <div class="component-section">
+                    <h3 class="component-section__title">Alert Messages</h3>
+
+                    <div class="alert alert-success" role="status">
+                        <p class="alert__title">Success!</p>
+                        <p class="alert__message">
+                            Your changes have been saved successfully.
+                        </p>
+                    </div>
+
+                    <div class="alert alert-warning" role="status">
+                        <p class="alert__title">Warning!</p>
+                        <p class="alert__message">
+                            Please check your information before continuing.
+                        </p>
+                    </div>
+
+                    <div class="alert alert-danger" role="alert">
+                        <p class="alert__title">Error!</p>
+                        <p class="alert__message">
+                            Something went wrong. Please try again.
+                        </p>
+                    </div>
+
+                    <div class="alert alert-info" role="status">
+                        <p class="alert__title">Information</p>
+                        <p class="alert__message">
+                            New component updates are available.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Form -->
+                <div class="component-section">
+                    <h3 class="component-section__title">Form Components</h3>
+
+                    <div class="card">
+                        <form action="#" method="get">
+                            <div class="form-group">
+                                <label for="name">Full Name</label>
+                                <input
+                                    type="text"
+                                    id="name"
+                                    name="name"
+                                    placeholder="Enter your name"
+                                    required
+                                >
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <input
+                                    type="email"
+                                    id="email"
+                                    name="email"
+                                    placeholder="Enter your email"
+                                    required
+                                >
+                                <span class="form-help">
+                                    Enter a valid email address.
+                                </span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message">Message</label>
+                                <textarea
+                                    id="message"
+                                    name="message"
+                                    placeholder="Write your message"
+                                ></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary">
+                                Submit Form
+                            </button>
+                        </form>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>
+            © 2026 PixelKit Component Library.
+            Built with HTML, CSS and SCSS.
+        </p>
+    </footer>
+
+</body>
+</html>

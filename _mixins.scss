@@ -1,0 +1,86 @@
+
+// ===================================
+// FLEXBOX MIXIN
+// ===================================
+
+@mixin flex-center {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+// ===================================
+// FLEX BETWEEN MIXIN
+// ===================================
+
+@mixin flex-between {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+// ===================================
+// RESPONSIVE MIXIN
+// ===================================
+
+@mixin respond($breakpoint) {
+    @if $breakpoint == mobile {
+        @media (max-width: $mobile) {
+            @content;
+        }
+    }
+
+    @else if $breakpoint == tablet {
+        @media (max-width: $tablet) {
+            @content;
+        }
+    }
+
+    @else if $breakpoint == desktop {
+        @media (max-width: $desktop) {
+            @content;
+        }
+    }
+}
+
+// ===================================
+// BUTTON MIXIN
+// ===================================
+
+@mixin button-style($background, $color: $white) {
+    background: $background;
+    color: $color;
+    border: 1px solid transparent;
+    border-radius: $radius-md;
+    padding: 12px 22px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.25s ease;
+
+    &:hover {
+        filter: brightness(0.92);
+        transform: translateY(-2px);
+    }
+
+    &:focus-visible {
+        outline: 3px solid rgba($primary, 0.35);
+        outline-offset: 3px;
+    }
+}
+
+// ===================================
+// CARD MIXIN
+// ===================================
+
+@mixin card-style {
+    background: $white;
+    border: 1px solid $border-color;
+    border-radius: $radius-lg;
+    box-shadow: $shadow-sm;
+    transition: 0.25s ease;
+
+    &:hover {
+        box-shadow: $shadow-md;
+        transform: translateY(-4px);
+    }
+}

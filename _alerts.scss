@@ -1,0 +1,41 @@
+@use "../abstracts/variables" as *;
+@use "../abstracts/mixins" as *;
+.alert {
+    padding: $space-md $space-lg;
+    border-radius: $radius-md;
+    border-left: 4px solid;
+    margin-bottom: $space-md;
+
+    &__title {
+        font-weight: 700;
+        margin-bottom: $space-xs;
+    }
+
+    &__message {
+        margin-bottom: 0;
+    }
+}
+
+.alert-success {
+    background: #ecfdf3;
+    border-color: $success;
+    color: #166534;
+}
+
+.alert-warning {
+    background: #fffbeb;
+    border-color: $warning;
+    color: #92400e;
+}
+
+.alert-danger {
+    background: #fef2f2;
+    border-color: $danger;
+    color: #991b1b;
+}
+
+.alert-info {
+    background: #eff6ff;
+    border-color: $info;
+    color: #075985;
+}

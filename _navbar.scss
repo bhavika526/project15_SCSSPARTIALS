@@ -1,0 +1,45 @@
+@use "../abstracts/variables" as *;
+@use "../abstracts/mixins" as *;
+.navbar {
+    @include flex-between;
+    padding: $space-lg 5%;
+    background: $white;
+    border-bottom: 1px solid $border-color;
+
+    &__brand {
+        color: $primary;
+        font-size: $font-large;
+        font-weight: 800;
+    }
+
+    &__links {
+        display: flex;
+        align-items: center;
+        gap: $space-xl;
+
+        a {
+            color: $text-color;
+            font-weight: 600;
+            transition: 0.2s ease;
+
+            &:hover,
+            &.active {
+                color: $primary;
+            }
+        }
+    }
+}
+
+@include respond(mobile) {
+    .navbar {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: $space-md;
+
+        &__links {
+            width: 100%;
+            flex-wrap: wrap;
+            gap: $space-md;
+        }
+    }
+}

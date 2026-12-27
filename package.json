@@ -1,0 +1,14 @@
+{
+  "name": "pixelkit-scss-component-library",
+  "version": "1.0.0",
+  "description": "Reusable component library developed using SCSS partials",
+  "private": true,
+  "scripts": {
+    "build": "sass --no-source-map scss/main.scss css/style.css",
+    "watch": "sass --watch scss/main.scss:css/style.css",
+    "check": "sass --no-source-map --quiet scss/main.scss css/style.css"
+  },
+  "devDependencies": {
+    "sass": "^1.109.0"
+  }
+}

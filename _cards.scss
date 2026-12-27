@@ -1,0 +1,48 @@
+@use "../abstracts/variables" as *;
+@use "../abstracts/mixins" as *;
+.card {
+    @include card-style;
+    padding: $space-xl;
+
+    &__icon {
+        @include flex-center;
+        width: 55px;
+        height: 55px;
+        border-radius: $radius-md;
+        background: rgba($primary, 0.1);
+        color: $primary;
+        font-size: 25px;
+        margin-bottom: $space-lg;
+    }
+
+    &__title {
+        font-size: $font-large;
+        margin-bottom: $space-sm;
+    }
+
+    &__description {
+        color: $text-color;
+        font-size: $font-normal;
+    }
+
+    &__footer {
+        @include flex-between;
+        border-top: 1px solid $border-color;
+        padding-top: $space-md;
+        margin-top: $space-lg;
+    }
+}
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: $space-lg;
+
+    @include respond(tablet) {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    @include respond(mobile) {
+        grid-template-columns: 1fr;
+    }
+}

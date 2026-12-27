@@ -1,0 +1,29 @@
+@use "../abstracts/variables" as *;
+@use "../abstracts/mixins" as *;
+.badge {
+    display: inline-block;
+    padding: 5px 12px;
+    border-radius: $radius-pill;
+    font-size: $font-small;
+    font-weight: 600;
+}
+
+.badge-primary {
+    background: rgba($primary, 0.12);
+    color: $primary;
+}
+
+.badge-success {
+    background: rgba($success, 0.12);
+    color: $success;
+}
+
+.badge-warning {
+    background: rgba($warning, 0.15);
+    color: #a16207;
+}
+
+.badge-danger {
+    background: rgba($danger, 0.12);
+    color: $danger;
+}
